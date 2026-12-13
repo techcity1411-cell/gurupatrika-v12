@@ -1,0 +1,1 @@
+# gurupatrika-v12
